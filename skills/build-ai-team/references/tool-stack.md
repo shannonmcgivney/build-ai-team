@@ -66,3 +66,12 @@ Fill the **Tools** section of the brain like this, so every teammate follows the
 ```
 
 Record what's connected and what isn't, so a teammate never pretends to use a tool it can't reach.
+
+## 5. Keep the connectors light
+
+Every connector hands Claude its full tool list, and that list takes up room before any work starts. Anthropic counted five common servers (GitHub, Slack, Sentry, Grafana, Splunk) at about 55,000 tokens. Two habits keep a team quick:
+
+- **Connect only what a teammate uses.** Claude Code loads a tool's details only when it's needed (tool search, on by default), but a long list still adds noise. Turn off connectors no teammate touches, and write the ones each teammate needs into its Tools line.
+- **Do the loop in a script.** When a job repeats across many records (tag 40 leads, check 200 invoices, pull a figure from every client folder), have the teammate write one short script that makes the calls and hands back only the summary. Forty separate tool calls each pass their full results back through the conversation; one script keeps them out. Cloudflare calls this Code Mode and Anthropic calls it programmatic tool calling. It needs somewhere to run code (Claude Code, a cloud session or a routine). In a plain chat, ask the connector for a filtered list or a count instead of record by record.
+
+A script follows the same autonomy rules as the teammate: a write the script makes is still a write, so it needs the same level in `autonomy.md`.

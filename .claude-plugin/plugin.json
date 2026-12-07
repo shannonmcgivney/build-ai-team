@@ -1,6 +1,6 @@
 {
   "name": "build-ai-team",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Sets up a business owner's first AI team: a shared brain reachable from any device and 3 to 5 Claude teammates, each owning one specialty, built around their biggest problem and the tools they already use, with scheduled automations like pipeline tracking, follow-ups and sweeps.",
   "author": {
     "name": "McGivney Media",
