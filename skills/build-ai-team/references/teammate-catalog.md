@@ -15,6 +15,8 @@ Name each teammate for its specialty, the way the owner talks: "Pipeline", "Foll
 
 Usually built as one teammate with two jobs. It's the most useful automation for most small businesses, because deals mostly die from a forgotten next step.
 
+**Ready-made:** the Pipeline Sweep skill (github.com/shannonmcgivney/pipeline-sweep) is this whole specialty plus the follow-up drafter and meeting follow-up below, in one end-of-day run: email and meeting transcripts into the pipeline, next steps on the to-do list with due dates, follow-up and nudge drafts, first drafts of promised proposals, and a short summary. It never sends. Install it and fill its config instead of writing these teammates. If it's in the team, the Follow-ups specialty below keeps only the invoice chaser.
+
 ## Follow-ups: nobody goes cold
 
 | Teammate | Job | Runs | Needs | Start at |

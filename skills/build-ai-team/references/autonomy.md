@@ -31,6 +31,7 @@ Step a teammate down the same way the first time it does something the owner did
 |---|---|---|
 | Pipeline keeper and next steps | Workdays, early morning and late afternoon | Runs first: it updates deals and adds dated tasks that everything else reads |
 | Follow-up drafter | Workdays, after the pipeline keeper | Drafts only, saved in the owner's drafts |
+| Pipeline Sweep (all three above in one run) | Workdays, late afternoon after the last call | Its summary is waiting for the next morning's brief |
 | Sweeps | Daily or 2 to 3 times a week, early morning | Report "nothing new" plainly. Skip weekends unless the owner works them. |
 | Morning brief | Workday mornings, last in the chain | Reads the sweep digests, today's calendar and the to-do list, then writes one short page |
 | Inbox triage | Once or twice a day | Level 1 or 2: labels and drafts only |

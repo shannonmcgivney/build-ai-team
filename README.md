@@ -13,7 +13,7 @@ Most people start with skills by building one here and one there, and none of th
 | **1. Read first** | Claude gathers what it already knows: memory, CLAUDE.md files, brand files, your website, your existing skills and which tools are connected (Notion, Gmail, Google Calendar, Todoist and so on). You correct a ten-line summary. |
 | **2. Biggest problem** | "What should we point the team at first?" Then what it costs you today, and what you'd notice in a month if it were fixed. |
 | **3. Your tools** | Your task board, calendar, notes app, files, email and pipeline. The team works inside them, so tasks land on *your* board with due dates and nobody starts a new list. |
-| **4. What runs on its own** | Claude recommends automations: the pipeline loop for anyone who sells (track every conversation, put each next step on your board with a due date, draft follow-ups when a lead goes quiet, a morning brief), plus sweeps for anything you search for over and over. |
+| **4. What runs on its own** | Claude recommends automations: the pipeline loop for anyone who sells (track every conversation, put each next step on your board with a due date, draft follow-ups when a lead goes quiet, a morning brief), plus sweeps for anything you search for over and over. The pipeline loop is installed ready-made from [Pipeline Sweep](https://github.com/shannonmcgivney/pipeline-sweep), set up from your answers. |
 | **5. Design** | 3 to 5 teammates, each owning one specialty (Pipeline, Follow-ups, Chief of staff, Research, Content, Operations...), with a daily run order. You approve the roster before anything is built. |
 | **6. Build and check** | The shared brain, each teammate, any sweeps, and a `TEAM.md` roster. A checker makes sure every teammate has a specialty, triggers, a "done means", a never-do list and no secrets in it. |
 | **7. Test with real work** | Every teammate runs once on something real so you see the actual output before you rely on it. |
@@ -59,6 +59,7 @@ Or install the folder as a plugin (it has `.claude-plugin/plugin.json`).
 
 ## Works well with
 
+- [Pipeline Sweep](https://github.com/shannonmcgivney/pipeline-sweep): the pipeline teammate this skill installs. Every afternoon it turns email and meetings into pipeline updates, follow-up drafts and next steps on your to-do list.
 - [Self-Improving Claude](https://github.com/shannonmcgivney/self-improving-claude): after a couple of weeks, it finds what your team keeps getting wrong and builds the skills you're missing.
 - [AI Brain Map](https://github.com/shannonmcgivney/ai-brain-map): draws your whole team as a 3D map in your brand colors.
 - [Human](https://github.com/shannonmcgivney/human-writing): makes sure what your teammates draft sounds like you.

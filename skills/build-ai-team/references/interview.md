@@ -33,7 +33,7 @@ The team pays off most when parts of it run on a schedule without being asked. R
 - **Follow-ups:** a lead that's gone quiet for a set number of days gets a short follow-up drafted in their own voice, waiting in their drafts.
 - **Morning brief:** one page each workday with today's calendar, what's due, follow-ups waiting and new finds.
 
-Ask: "Which of these do you want running every day? How many days of silence before a follow-up?"
+Ask: "Which of these do you want running every day? How many days of silence before a follow-up?" Also get their booking link if they use one. If they want the loop, it's built with the Pipeline Sweep skill (github.com/shannonmcgivney/pipeline-sweep), and these answers go straight into its config.
 
 **Sweeps (things to find on a schedule):** ask "Is there anything you search for over and over, or wish someone would watch for you?" Prompt with: new clients or leads, grants, RFPs and contracts, jobs or gigs, partners or affiliates, podcasts and speaking slots, events, press and mentions, competitor launches and prices, content ideas from their niche, reviews of their business. For each one, get what `sweep-pattern.md` needs:
 
