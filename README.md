@@ -4,6 +4,8 @@ Say **"build my AI team"** and Claude sets up your first team of AI teammates fo
 
 **[⬇️ Download build-ai-team.zip](https://github.com/shannonmcgivney/build-ai-team/releases/latest/download/build-ai-team.zip)**
 
+Use this link, not GitHub's green Code button. That button zips the whole repo, which Claude can't upload as a skill.
+
 Most people start with skills by building one here and one there, and none of them talk to each other. This skill starts like a good manager would. Claude reads what it already knows about you (memory, project and brand files, your website, the tools you've connected), asks only about what's missing, and points the team at the biggest problem in your business first. Then it builds 3 to 5 teammates for that problem and recommends which ones should run on their own every day.
 
 ## What it does
@@ -33,7 +35,7 @@ A sweep is a teammate that looks for something on a schedule: leads, grants, RFP
 
 ## Install
 
-**Claude.ai or the Claude app:** download the zip above, then go to Settings → Capabilities → Skills → Upload skill. In Claude.ai, the skill hands your teammates back as zips to upload the same way, and the brain goes in a Project. Scheduled automations need Claude Code or the Claude desktop app's Scheduled tasks.
+**Claude.ai or the Claude app:** download `build-ai-team.zip` from the link above (don't unzip it), then go to **Customize → Skills → + Add → Upload skill** and pick the zip. In Claude.ai, the skill hands your teammates back as zips to upload the same way, and the brain goes in a Project. Scheduled automations need Claude Code or the Claude desktop app's Scheduled tasks.
 
 **Claude Code** (best for scheduled teammates and sweeps):
 
